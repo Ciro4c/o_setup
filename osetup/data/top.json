@@ -1,20 +1,20 @@
 {
  "selfhost": {
   "label": "Self-hosted — tất cả",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "awesome-selfhosted/awesome-selfhosted",
-    "stars": 351979,
+    "stars": 352286,
     "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
     "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "license": "NOASSERTION",
     "language": "",
-    "updated": "2026-12-28"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "n8n-io/n8n",
-    "stars": 216162,
+    "stars": 216245,
     "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "url": "https://github.com/n8n-io/n8n",
     "license": "NOASSERTION",
@@ -23,79 +23,79 @@
    },
    {
     "full_name": "Significant-Gravitas/AutoGPT",
-    "stars": 188859,
+    "stars": 188874,
     "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
     "url": "https://github.com/Significant-Gravitas/AutoGPT",
     "license": "NOASSERTION",
     "language": "Python",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "open-webui/open-webui",
-    "stars": 162623,
+    "stars": 162693,
     "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "url": "https://github.com/open-webui/open-webui",
     "license": "NOASSERTION",
     "language": "Svelte",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "immich-app/immich",
-    "stars": 124961,
+    "stars": 125044,
     "desc": "High performance self-hosted photo and video management solution.",
     "url": "https://github.com/immich-app/immich",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
-    "stars": 103822,
+    "stars": 104177,
     "desc": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "license": "NOASSERTION",
     "language": "JavaScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "Stirling-Tools/Stirling-PDF",
-    "stars": 100414,
+    "stars": 100480,
     "desc": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
     "url": "https://github.com/Stirling-Tools/Stirling-PDF",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "louislam/uptime-kuma",
-    "stars": 96137,
+    "stars": 96176,
     "desc": "A fancy self-hosted monitoring tool",
     "url": "https://github.com/louislam/uptime-kuma",
     "license": "MIT",
     "language": "JavaScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "unslothai/unsloth",
-    "stars": 86266,
+    "stars": 86623,
     "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "url": "https://github.com/unslothai/unsloth",
     "license": "Apache-2.0",
     "language": "Python",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "netdata/netdata",
-    "stars": 82093,
+    "stars": 82102,
     "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
     "url": "https://github.com/netdata/netdata",
     "license": "GPL-3.0",
     "language": "Go",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "coollabsio/coolify",
-    "stars": 68882,
+    "stars": 68905,
     "desc": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
     "url": "https://github.com/coollabsio/coolify",
     "license": "Apache-2.0",
@@ -104,34 +104,34 @@
    },
    {
     "full_name": "usememos/memos",
-    "stars": 65412,
+    "stars": 65419,
     "desc": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
     "url": "https://github.com/usememos/memos",
     "license": "MIT",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "go-gitea/gitea",
-    "stars": 59966,
+    "stars": 59982,
     "desc": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
     "url": "https://github.com/go-gitea/gitea",
     "license": "MIT",
     "language": "Go",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "appwrite/appwrite",
-    "stars": 59625,
+    "stars": 59665,
     "desc": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
     "url": "https://github.com/appwrite/appwrite",
     "license": "BSD-3-Clause",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "pathwaycom/serviette",
-    "stars": 58521,
+    "stars": 58513,
     "desc": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
     "url": "https://github.com/pathwaycom/serviette",
     "license": "MIT",
@@ -140,76 +140,76 @@
    },
    {
     "full_name": "QuantumNous/new-api",
-    "stars": 54501,
+    "stars": 54529,
     "desc": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
     "url": "https://github.com/QuantumNous/new-api",
     "license": "AGPL-3.0",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "ClickHouse/ClickHouse",
-    "stars": 51859,
+    "stars": 51875,
     "desc": "ClickHouse® is a real-time analytics database management system",
     "url": "https://github.com/ClickHouse/ClickHouse",
     "license": "Apache-2.0",
     "language": "C++",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "HKUDS/nanobot",
-    "stars": 51155,
+    "stars": 51179,
     "desc": "Your lightweight open-source personal agent.",
     "url": "https://github.com/HKUDS/nanobot",
     "license": "MIT",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "LibreChat-AI/LibreChat",
-    "stars": 48803,
+    "stars": 48820,
     "desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
     "url": "https://github.com/LibreChat-AI/LibreChat",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "gogs/gogs",
-    "stars": 48102,
+    "stars": 48107,
     "desc": "The painless way to host your own Git service",
     "url": "https://github.com/gogs/gogs",
     "license": "MIT",
     "language": "Go",
-    "updated": "2026-12-30"
+    "updated": "2027-01-01"
    }
   ]
  },
  "crm": {
   "label": "CRM / chăm sóc khách hàng",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "twentyhq/twenty",
-    "stars": 63008,
+    "stars": 63050,
     "desc": "The open alternative to Salesforce, designed for AI.",
     "url": "https://github.com/twentyhq/twenty",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "frappe/erpnext",
-    "stars": 42696,
+    "stars": 42715,
     "desc": "Free and Open Source Enterprise Resource Planning (ERP)",
     "url": "https://github.com/frappe/erpnext",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "hcengineering/platform",
-    "stars": 28441,
+    "stars": 28453,
     "desc": "Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
     "url": "https://github.com/hcengineering/platform",
     "license": "EPL-2.0",
@@ -218,25 +218,25 @@
    },
    {
     "full_name": "monicahq/monica",
-    "stars": 26182,
+    "stars": 26451,
     "desc": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
     "url": "https://github.com/monicahq/monica",
     "license": "AGPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "nocobase/nocobase",
-    "stars": 25502,
+    "stars": 25515,
     "desc": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
     "url": "https://github.com/nocobase/nocobase",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "krayin/laravel-crm",
-    "stars": 24473,
+    "stars": 24478,
     "desc": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
     "url": "https://github.com/krayin/laravel-crm",
     "license": "MIT",
@@ -245,7 +245,7 @@
    },
    {
     "full_name": "aureuserp/aureuserp",
-    "stars": 12597,
+    "stars": 12600,
     "desc": "Free and Open Source ERP software",
     "url": "https://github.com/aureuserp/aureuserp",
     "license": "MIT",
@@ -254,16 +254,16 @@
    },
    {
     "full_name": "akaunting/akaunting",
-    "stars": 10421,
+    "stars": 10424,
     "desc": "Online Accounting Software",
     "url": "https://github.com/akaunting/akaunting",
     "license": "NOASSERTION",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "idurar/idurar-erp-crm",
-    "stars": 9025,
+    "stars": 9028,
     "desc": "Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React",
     "url": "https://github.com/idurar/idurar-erp-crm",
     "license": "AGPL-3.0",
@@ -272,25 +272,25 @@
    },
    {
     "full_name": "ever-co/gauzy",
-    "stars": 8998,
+    "stars": 9001,
     "desc": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
     "url": "https://github.com/ever-co/gauzy",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Dolibarr/dolibarr",
-    "stars": 8027,
+    "stars": 8034,
     "desc": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
     "url": "https://github.com/Dolibarr/dolibarr",
     "license": "GPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "macro-inc/macro",
-    "stars": 7305,
+    "stars": 7322,
     "desc": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
     "url": "https://github.com/macro-inc/macro",
     "license": "AGPL-3.0",
@@ -299,7 +299,7 @@
    },
    {
     "full_name": "openblocks-dev/openblocks",
-    "stars": 6247,
+    "stars": 6248,
     "desc": "🔥 🔥 🔥 The Open Source Retool Alternative",
     "url": "https://github.com/openblocks-dev/openblocks",
     "license": "AGPL-3.0",
@@ -308,7 +308,7 @@
    },
    {
     "full_name": "SuiteCRM/SuiteCRM",
-    "stars": 5942,
+    "stars": 5943,
     "desc": "SuiteCRM - Open source CRM for the world",
     "url": "https://github.com/SuiteCRM/SuiteCRM",
     "license": "AGPL-3.0",
@@ -317,7 +317,7 @@
    },
    {
     "full_name": "melgarafael/DeskcommCRM",
-    "stars": 5896,
+    "stars": 5906,
     "desc": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
     "url": "https://github.com/melgarafael/DeskcommCRM",
     "license": "MIT",
@@ -326,7 +326,7 @@
    },
    {
     "full_name": "ArnasDon/wacrm",
-    "stars": 5316,
+    "stars": 5347,
     "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "url": "https://github.com/ArnasDon/wacrm",
     "license": "MIT",
@@ -335,34 +335,34 @@
    },
    {
     "full_name": "Volmarg/personal-management-system",
-    "stars": 4224,
+    "stars": 4227,
     "desc": "Your web application for managing personal data.",
     "url": "https://github.com/Volmarg/personal-management-system",
     "license": "MIT",
     "language": "PHP",
-    "updated": "2026-12-21"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "frappe/crm",
-    "stars": 4205,
+    "stars": 4209,
     "desc": "Fully featured, open source CRM",
     "url": "https://github.com/frappe/crm",
     "license": "AGPL-3.0",
     "language": "JavaScript",
-    "updated": "2026-12-30"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "espocrm/espocrm",
-    "stars": 3770,
+    "stars": 3776,
     "desc": "EspoCRM – Open Source CRM Application",
     "url": "https://github.com/espocrm/espocrm",
     "license": "AGPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "InvoicePlane/InvoicePlane",
-    "stars": 3345,
+    "stars": 3346,
     "desc": "A self-hosted open source application for managing your invoices, clients and payments.",
     "url": "https://github.com/InvoicePlane/InvoicePlane",
     "license": "NOASSERTION",
@@ -373,29 +373,29 @@
  },
  "erp": {
   "label": "ERP",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "odoo/odoo",
-    "stars": 56794,
+    "stars": 56801,
     "desc": "Odoo. Open Source Apps To Grow Your Business.",
     "url": "https://github.com/odoo/odoo",
     "license": "NOASSERTION",
     "language": "Python",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "frappe/erpnext",
-    "stars": 42696,
+    "stars": 42715,
     "desc": "Free and Open Source Enterprise Resource Planning (ERP)",
     "url": "https://github.com/frappe/erpnext",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "aureuserp/aureuserp",
-    "stars": 12597,
+    "stars": 12600,
     "desc": "Free and Open Source ERP software",
     "url": "https://github.com/aureuserp/aureuserp",
     "license": "MIT",
@@ -404,16 +404,16 @@
    },
    {
     "full_name": "akaunting/akaunting",
-    "stars": 10421,
+    "stars": 10424,
     "desc": "Online Accounting Software",
     "url": "https://github.com/akaunting/akaunting",
     "license": "NOASSERTION",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "grocy/grocy",
-    "stars": 9840,
+    "stars": 9843,
     "desc": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
     "url": "https://github.com/grocy/grocy",
     "license": "MIT",
@@ -422,7 +422,7 @@
    },
    {
     "full_name": "idurar/idurar-erp-crm",
-    "stars": 9025,
+    "stars": 9028,
     "desc": "Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React",
     "url": "https://github.com/idurar/idurar-erp-crm",
     "license": "AGPL-3.0",
@@ -431,25 +431,25 @@
    },
    {
     "full_name": "ever-co/gauzy",
-    "stars": 8998,
+    "stars": 9001,
     "desc": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
     "url": "https://github.com/ever-co/gauzy",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Dolibarr/dolibarr",
-    "stars": 8027,
+    "stars": 8034,
     "desc": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
     "url": "https://github.com/Dolibarr/dolibarr",
     "license": "GPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "jishenghua/jshERP",
-    "stars": 4820,
+    "stars": 4822,
     "desc": "管伊佳ERP（原名华夏ERP）基于SpringBoot框架和SaaS模式，立志为中小企业提供开源好用的ERP软件，目前专注进销存+财务功能。主要模块有零售管理、采购管理、销售管理、仓库管理、财务管理、报表查询、系统管理等。支持预付款、收入支出、仓库调拨、组装拆卸、订单等特色功能。拥有库存状况、出入库统计等报表。同时对角色和权限进行了细致全面控制，精确到每个按钮和菜单。",
     "url": "https://github.com/jishenghua/jshERP",
     "license": "Apache-2.0",
@@ -458,21 +458,21 @@
    },
    {
     "full_name": "crbnos/carbon",
-    "stars": 2941,
+    "stars": 2942,
     "desc": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
     "url": "https://github.com/crbnos/carbon",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "frappe/frappe_docker",
-    "stars": 2676,
+    "stars": 2677,
     "desc": "Docker environment for developing, deploying, and running Frappe applications (ERPNext and custom apps) in production and development",
     "url": "https://github.com/frappe/frappe_docker",
     "license": "MIT",
     "language": "Python",
-    "updated": "2026-12-30"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "metasfresh/metasfresh",
@@ -490,11 +490,11 @@
     "url": "https://github.com/open-mercato/open-mercato",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "FJ-OMS/oms-erp",
-    "stars": 1942,
+    "stars": 1960,
     "desc": "一站式全渠道业务中台系统包括订单管理系统OMS/电商ERP、库存WMS统一管理系统和SAP财务管理系统等，实现快速部署，并帮助企业后续自主进行开发迭代，实现数字化转型，并有多个经典案例。中台系统包括：通用业务中台、强大的技术中台Springcloud/Istio、后续开发方案的设计，技术(K8S,SERVERLESS)及管理人员的培训等。",
     "url": "https://github.com/FJ-OMS/oms-erp",
     "license": "Apache-2.0",
@@ -503,12 +503,12 @@
    },
    {
     "full_name": "datadrivenconstruction/OpenConstructionERP",
-    "stars": 1786,
+    "stars": 1790,
     "desc": "Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 45 languages, 277 modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp",
     "url": "https://github.com/datadrivenconstruction/OpenConstructionERP",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "steedos/steedos-platform",
@@ -538,6 +538,15 @@
     "updated": "2020-08-03"
    },
    {
+    "full_name": "dromara/skyeye",
+    "stars": 1258,
+    "desc": "智能办公OA系统[SpringBoot2-快速开发平台]，适用于医院，学校，中小型企业等机构的管理。Activiti5.22+动态表单实现零java代码即可做到复杂业务的流程实施，同时包含文件在线操作、日志、考勤、CRM、ERP进销存、项目、拖拽式生成问卷、日程、笔记、计划、行政等多种复杂业务功能。同时，可进行授权二开。",
+    "url": "https://github.com/dromara/skyeye",
+    "license": "MIT",
+    "language": "Java",
+    "updated": "2026-12-17"
+   },
+   {
     "full_name": "OCA/web",
     "stars": 1257,
     "desc": "Odoo web client UI related addons",
@@ -545,43 +554,34 @@
     "license": "AGPL-3.0",
     "language": "JavaScript",
     "updated": "2026-12-30"
-   },
-   {
-    "full_name": "dromara/skyeye",
-    "stars": 1257,
-    "desc": "智能办公OA系统[SpringBoot2-快速开发平台]，适用于医院，学校，中小型企业等机构的管理。Activiti5.22+动态表单实现零java代码即可做到复杂业务的流程实施，同时包含文件在线操作、日志、考勤、CRM、ERP进销存、项目、拖拽式生成问卷、日程、笔记、计划、行政等多种复杂业务功能。同时，可进行授权二开。",
-    "url": "https://github.com/dromara/skyeye",
-    "license": "MIT",
-    "language": "Java",
-    "updated": "2026-12-17"
    }
   ]
  },
  "accounting": {
   "label": "Kế toán / hoá đơn",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "frappe/erpnext",
-    "stars": 42696,
+    "stars": 42715,
     "desc": "Free and Open Source Enterprise Resource Planning (ERP)",
     "url": "https://github.com/frappe/erpnext",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "firefly-iii/firefly-iii",
-    "stars": 25629,
+    "stars": 25635,
     "desc": "Firefly III: a personal finances manager",
     "url": "https://github.com/firefly-iii/firefly-iii",
     "license": "AGPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "aureuserp/aureuserp",
-    "stars": 12597,
+    "stars": 12600,
     "desc": "Free and Open Source ERP software",
     "url": "https://github.com/aureuserp/aureuserp",
     "license": "MIT",
@@ -590,16 +590,16 @@
    },
    {
     "full_name": "akaunting/akaunting",
-    "stars": 10421,
+    "stars": 10424,
     "desc": "Online Accounting Software",
     "url": "https://github.com/akaunting/akaunting",
     "license": "NOASSERTION",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "idurar/idurar-erp-crm",
-    "stars": 9025,
+    "stars": 9028,
     "desc": "Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React",
     "url": "https://github.com/idurar/idurar-erp-crm",
     "license": "AGPL-3.0",
@@ -608,25 +608,25 @@
    },
    {
     "full_name": "ever-co/gauzy",
-    "stars": 8998,
+    "stars": 9001,
     "desc": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
     "url": "https://github.com/ever-co/gauzy",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Dolibarr/dolibarr",
-    "stars": 8027,
+    "stars": 8034,
     "desc": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
     "url": "https://github.com/Dolibarr/dolibarr",
     "license": "GPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "vas3k/TaxHacker",
-    "stars": 6965,
+    "stars": 6969,
     "desc": "Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories",
     "url": "https://github.com/vas3k/TaxHacker",
     "license": "MIT",
@@ -635,12 +635,12 @@
    },
    {
     "full_name": "mayswind/ezbookkeeping",
-    "stars": 6361,
+    "stars": 6363,
     "desc": "ezBookkeeping is an open source, powerful, self-hosted personal finance app that is easy to use.",
     "url": "https://github.com/mayswind/ezbookkeeping",
     "license": "MIT",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "ledger/ledger",
@@ -653,7 +653,7 @@
    },
    {
     "full_name": "3proxy/3proxy",
-    "stars": 5704,
+    "stars": 5705,
     "desc": "3proxy - tiny free proxy server",
     "url": "https://github.com/3proxy/3proxy",
     "license": "NOASSERTION",
@@ -662,7 +662,7 @@
    },
    {
     "full_name": "hledgerorg/hledger",
-    "stars": 4887,
+    "stars": 4891,
     "desc": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
     "url": "https://github.com/hledgerorg/hledger",
     "license": "GPL-3.0",
@@ -671,30 +671,30 @@
    },
    {
     "full_name": "bigcapitalhq/bigcapital",
-    "stars": 4363,
+    "stars": 4364,
     "desc": "💵 Independent financial accounting with intelligent reporting, alternative to Quickbooks, Xero, Wave.",
     "url": "https://github.com/bigcapitalhq/bigcapital",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "rotki/rotki",
-    "stars": 4121,
+    "stars": 4122,
     "desc": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
     "url": "https://github.com/rotki/rotki",
     "license": "AGPL-3.0",
     "language": "Python",
-    "updated": "2026-12-30"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "TNT-Likely/BeeCount",
-    "stars": 3215,
+    "stars": 3235,
     "desc": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
     "url": "https://github.com/TNT-Likely/BeeCount",
     "license": "NOASSERTION",
     "language": "Dart",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "metasfresh/metasfresh",
@@ -712,7 +712,7 @@
     "url": "https://github.com/bex-co/beancount-io",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "panshak/accountill",
@@ -745,20 +745,20 @@
  },
  "pm": {
   "label": "Quản lý dự án / Kanban",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "paperclipai/paperclip",
-    "stars": 125961,
+    "stars": 126245,
     "desc": "The open-source app everyone uses to manage agents at work",
     "url": "https://github.com/paperclipai/paperclip",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "AppFlowy-IO/AppFlowy",
-    "stars": 81139,
+    "stars": 81167,
     "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
     "url": "https://github.com/AppFlowy-IO/AppFlowy",
     "license": "AGPL-3.0",
@@ -767,25 +767,25 @@
    },
    {
     "full_name": "makeplane/plane",
-    "stars": 64893,
+    "stars": 64921,
     "desc": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
     "url": "https://github.com/makeplane/plane",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "frappe/erpnext",
-    "stars": 42696,
+    "stars": 42715,
     "desc": "Free and Open Source Enterprise Resource Planning (ERP)",
     "url": "https://github.com/frappe/erpnext",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "hcengineering/platform",
-    "stars": 28441,
+    "stars": 28453,
     "desc": "Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
     "url": "https://github.com/hcengineering/platform",
     "license": "EPL-2.0",
@@ -794,7 +794,7 @@
    },
    {
     "full_name": "mattermost-community/focalboard",
-    "stars": 26591,
+    "stars": 26589,
     "desc": "Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.",
     "url": "https://github.com/mattermost-community/focalboard",
     "license": "NOASSERTION",
@@ -803,25 +803,25 @@
    },
    {
     "full_name": "nocobase/nocobase",
-    "stars": 25502,
+    "stars": 25515,
     "desc": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
     "url": "https://github.com/nocobase/nocobase",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "opf/openproject",
-    "stars": 18691,
+    "stars": 18707,
     "desc": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
     "url": "https://github.com/opf/openproject",
     "license": "GPL-3.0",
     "language": "Ruby",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "architecture-decision-record/architecture-decision-record",
-    "stars": 17723,
+    "stars": 17728,
     "desc": "Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation",
     "url": "https://github.com/architecture-decision-record/architecture-decision-record",
     "license": "NOASSERTION",
@@ -839,25 +839,25 @@
    },
    {
     "full_name": "Leantime/leantime",
-    "stars": 12291,
+    "stars": 12296,
     "desc": "Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.",
     "url": "https://github.com/Leantime/leantime",
     "license": "AGPL-3.0",
     "language": "PHP",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "usekaneo/kaneo",
-    "stars": 10215,
+    "stars": 10214,
     "desc": "⚡ Project management that doesn't become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use Kaneo Cloud.",
     "url": "https://github.com/usekaneo/kaneo",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "kanboard/kanboard",
-    "stars": 10030,
+    "stars": 10031,
     "desc": "Kanban project management software",
     "url": "https://github.com/kanboard/kanboard",
     "license": "MIT",
@@ -866,16 +866,16 @@
    },
    {
     "full_name": "ever-co/gauzy",
-    "stars": 8998,
+    "stars": 9001,
     "desc": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
     "url": "https://github.com/ever-co/gauzy",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "automazeio/ccpm",
-    "stars": 8526,
+    "stars": 8528,
     "desc": "Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
     "url": "https://github.com/automazeio/ccpm",
     "license": "MIT",
@@ -884,16 +884,16 @@
    },
    {
     "full_name": "go-vikunja/vikunja",
-    "stars": 6524,
+    "stars": 6535,
     "desc": "The task manager you actually own.",
     "url": "https://github.com/go-vikunja/vikunja",
     "license": "AGPL-3.0",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "AhmadHassan-BTed/Jantt",
-    "stars": 6234,
+    "stars": 6233,
     "desc": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
     "url": "https://github.com/AhmadHassan-BTed/Jantt",
     "license": "MIT",
@@ -902,12 +902,12 @@
    },
    {
     "full_name": "kuaifan/dootask",
-    "stars": 5667,
+    "stars": 5668,
     "desc": "开源团队协作与 AI 员工工作台（看板/甘特图/加密IM/协同文档/脑图流程图/MCP，Docker私有化）| Open-source self-hosted team workspace & AI employees platform (Laravel 13 + Vue 3).",
     "url": "https://github.com/kuaifan/dootask",
     "license": "AGPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-23"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "JordanKnott/taskcafe",
@@ -931,20 +931,20 @@
  },
  "wiki": {
   "label": "Wiki / ghi chú / tài liệu",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "toeverything/AFFiNE",
-    "stars": 83514,
+    "stars": 83533,
     "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
     "url": "https://github.com/toeverything/AFFiNE",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "AppFlowy-IO/AppFlowy",
-    "stars": 81139,
+    "stars": 81167,
     "desc": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
     "url": "https://github.com/AppFlowy-IO/AppFlowy",
     "license": "AGPL-3.0",
@@ -953,25 +953,25 @@
    },
    {
     "full_name": "outline/outline",
-    "stars": 41740,
+    "stars": 41745,
     "desc": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
     "url": "https://github.com/outline/outline",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Tencent/WeKnora",
-    "stars": 40507,
+    "stars": 40724,
     "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
     "url": "https://github.com/Tencent/WeKnora",
     "license": "NOASSERTION",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "TriliumNext/Trilium",
-    "stars": 39784,
+    "stars": 39803,
     "desc": "Build your personal knowledge base with Trilium Notes",
     "url": "https://github.com/TriliumNext/Trilium",
     "license": "AGPL-3.0",
@@ -980,16 +980,16 @@
    },
    {
     "full_name": "requarks/wiki",
-    "stars": 29576,
+    "stars": 29584,
     "desc": "Wiki.js | Next Generation Open Source Wiki",
     "url": "https://github.com/requarks/wiki",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "hcengineering/platform",
-    "stars": 28441,
+    "stars": 28453,
     "desc": "Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)",
     "url": "https://github.com/hcengineering/platform",
     "license": "EPL-2.0",
@@ -998,7 +998,7 @@
    },
    {
     "full_name": "docmost/docmost",
-    "stars": 22794,
+    "stars": 22816,
     "desc": "Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion.",
     "url": "https://github.com/docmost/docmost",
     "license": "AGPL-3.0",
@@ -1007,12 +1007,12 @@
    },
    {
     "full_name": "BookStackApp/BookStack",
-    "stars": 19198,
+    "stars": 19197,
     "desc": "NOW MANAGED ON CODEBERG",
     "url": "https://github.com/BookStackApp/BookStack",
     "license": "MIT",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "AsyncFuncAI/deepwiki-open",
@@ -1034,16 +1034,16 @@
    },
    {
     "full_name": "iamgio/quarkdown",
-    "stars": 16760,
+    "stars": 16869,
     "desc": "🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.",
     "url": "https://github.com/iamgio/quarkdown",
     "license": "GPL-3.0",
     "language": "Kotlin",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "haiwen/seafile",
-    "stars": 15578,
+    "stars": 15584,
     "desc": "Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views",
     "url": "https://github.com/haiwen/seafile",
     "license": "NOASSERTION",
@@ -1052,16 +1052,16 @@
    },
    {
     "full_name": "theonedev/onedev",
-    "stars": 15450,
+    "stars": 15452,
     "desc": "The Unified and Autonomous Development Platform",
     "url": "https://github.com/theonedev/onedev",
     "license": "MIT",
     "language": "Java",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "gollum/gollum",
-    "stars": 14361,
+    "stars": 14359,
     "desc": "A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content.",
     "url": "https://github.com/gollum/gollum",
     "license": "MIT",
@@ -1088,7 +1088,7 @@
    },
    {
     "full_name": "ctf-wiki/ctf-wiki",
-    "stars": 9865,
+    "stars": 9864,
     "desc": "Come and join us, we need you!",
     "url": "https://github.com/ctf-wiki/ctf-wiki",
     "license": "NOASSERTION",
@@ -1106,7 +1106,7 @@
    },
    {
     "full_name": "TiddlyWiki/TiddlyWiki5",
-    "stars": 8727,
+    "stars": 8729,
     "desc": "A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc.",
     "url": "https://github.com/TiddlyWiki/TiddlyWiki5",
     "license": "NOASSERTION",
@@ -1117,20 +1117,20 @@
  },
  "bi": {
   "label": "Phân tích / BI / dashboard",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "grafana/grafana",
-    "stars": 78703,
+    "stars": 78723,
     "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
     "url": "https://github.com/grafana/grafana",
     "license": "AGPL-3.0",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "apache/superset",
-    "stars": 76160,
+    "stars": 76161,
     "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "url": "https://github.com/apache/superset",
     "license": "Apache-2.0",
@@ -1139,7 +1139,7 @@
    },
    {
     "full_name": "metabase/metabase",
-    "stars": 51198,
+    "stars": 51209,
     "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "url": "https://github.com/metabase/metabase",
     "license": "NOASSERTION",
@@ -1148,16 +1148,16 @@
    },
    {
     "full_name": "streamlit/streamlit",
-    "stars": 47123,
+    "stars": 47142,
     "desc": "Streamlit — The agent-native framework for data apps and dashboards.",
     "url": "https://github.com/streamlit/streamlit",
     "license": "Apache-2.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "getredash/redash",
-    "stars": 28945,
+    "stars": 28948,
     "desc": "Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data.",
     "url": "https://github.com/getredash/redash",
     "license": "BSD-2-Clause",
@@ -1166,25 +1166,25 @@
    },
    {
     "full_name": "dataease/dataease",
-    "stars": 24825,
+    "stars": 24824,
     "desc": "🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau.",
     "url": "https://github.com/dataease/dataease",
     "license": "NOASSERTION",
     "language": "Java",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "cube-js/cube",
-    "stars": 21849,
+    "stars": 21856,
     "desc": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
     "url": "https://github.com/cube-js/cube",
     "license": "NOASSERTION",
     "language": "Rust",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Canner/WrenAI",
-    "stars": 18667,
+    "stars": 18676,
     "desc": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
     "url": "https://github.com/Canner/WrenAI",
     "license": "NOASSERTION",
@@ -1193,7 +1193,7 @@
    },
    {
     "full_name": "virgili0/Virgilio",
-    "stars": 15026,
+    "stars": 15027,
     "desc": "Your new Mentor for Data Science E-Learning.",
     "url": "https://github.com/virgili0/Virgilio",
     "license": "NOASSERTION",
@@ -1202,7 +1202,7 @@
    },
    {
     "full_name": "dbt-labs/dbt",
-    "stars": 14392,
+    "stars": 14399,
     "desc": "dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.",
     "url": "https://github.com/dbt-labs/dbt",
     "license": "Apache-2.0",
@@ -1211,16 +1211,16 @@
    },
    {
     "full_name": "perspective-dev/perspective",
-    "stars": 12285,
+    "stars": 12307,
     "desc": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
     "url": "https://github.com/perspective-dev/perspective",
     "license": "Apache-2.0",
     "language": "Rust",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "evidence-dev/evidence",
-    "stars": 7244,
+    "stars": 7245,
     "desc": "Business intelligence as code: build fast, interactive data visualizations in SQL and markdown",
     "url": "https://github.com/evidence-dev/evidence",
     "license": "MIT",
@@ -1234,11 +1234,11 @@
     "url": "https://github.com/lightdash/lightdash",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "openblocks-dev/openblocks",
-    "stars": 6247,
+    "stars": 6248,
     "desc": "🔥 🔥 🔥 The Open Source Retool Alternative",
     "url": "https://github.com/openblocks-dev/openblocks",
     "license": "AGPL-3.0",
@@ -1256,12 +1256,12 @@
    },
    {
     "full_name": "briefercloud/briefer",
-    "stars": 4322,
+    "stars": 4324,
     "desc": "Dashboards and notebooks in a single place. Create powerful and flexible dashboards using code, or build beautiful Notion-like notebooks and share them with your team.",
     "url": "https://github.com/briefercloud/briefer",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2025-08-07"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "TuiQiao/CBoard",
@@ -1274,21 +1274,21 @@
    },
    {
     "full_name": "Zafer-Liu/Data-Analysis-Agent",
-    "stars": 2699,
+    "stars": 2700,
     "desc": "Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts, statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs. Apache-2.0.",
     "url": "https://github.com/Zafer-Liu/Data-Analysis-Agent",
     "license": "Apache-2.0",
     "language": "Python",
-    "updated": "2026-12-30"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "quarylabs/quary",
-    "stars": 2394,
+    "stars": 2395,
     "desc": "Open-source BI for engineers",
     "url": "https://github.com/quarylabs/quary",
     "license": "Apache-2.0",
     "language": "Rust",
-    "updated": "2026-12-30"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "thenaturalist/awesome-business-intelligence",
@@ -1303,11 +1303,11 @@
  },
  "chat": {
   "label": "Chat / họp / cộng tác",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "khoj-ai/khoj",
-    "stars": 38583,
+    "stars": 38592,
     "desc": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
     "url": "https://github.com/khoj-ai/khoj",
     "license": "AGPL-3.0",
@@ -1316,7 +1316,7 @@
    },
    {
     "full_name": "owncast/owncast",
-    "stars": 11798,
+    "stars": 11803,
     "desc": "Take control over your live stream video by running it yourself.  Streaming + chat out of the box.",
     "url": "https://github.com/owncast/owncast",
     "license": "MIT",
@@ -1325,7 +1325,7 @@
    },
    {
     "full_name": "colanode/colanode",
-    "stars": 5273,
+    "stars": 5272,
     "desc": "Open-source and local-first Slack and Notion alternative that puts you in control of your data",
     "url": "https://github.com/colanode/colanode",
     "license": "Apache-2.0",
@@ -1334,7 +1334,7 @@
    },
    {
     "full_name": "WuKongIM/WuKongIM",
-    "stars": 5077,
+    "stars": 5078,
     "desc": "More than just IM — Self-hosted realtime messaging, durable AI streaming & multi-agent engine in one Go binary (256-slot Raft) | 不只是即时通讯(IM)",
     "url": "https://github.com/WuKongIM/WuKongIM",
     "license": "Apache-2.0",
@@ -1361,12 +1361,12 @@
    },
    {
     "full_name": "cogwheel0/conduit",
-    "stars": 2715,
+    "stars": 2725,
     "desc": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
     "url": "https://github.com/cogwheel0/conduit",
     "license": "GPL-3.0",
     "language": "Dart",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "taoshihan1991/goflylivechat",
@@ -1379,12 +1379,12 @@
    },
    {
     "full_name": "agentes-chat/agentes-chat",
-    "stars": 2533,
+    "stars": 2542,
     "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
     "url": "https://github.com/agentes-chat/agentes-chat",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "cogentapps/chat-with-gpt",
@@ -1402,7 +1402,7 @@
     "url": "https://github.com/OpenVidu/openvidu",
     "license": "Apache-2.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "agno-agi/agent-ui",
@@ -1420,7 +1420,7 @@
     "url": "https://github.com/metadist/synaplan",
     "license": "Apache-2.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "un/inbox",
@@ -1442,7 +1442,7 @@
    },
    {
     "full_name": "aozorae/Edgechat",
-    "stars": 1539,
+    "stars": 1542,
     "desc": "完全运行于 Cloudflare Worker的现代聊天系统：实时通信、Telegram 双向桥接、消息与文件加密 A modern, self-hosted team chat built on Cloudflare — realtime messaging, Telegram bridge, encrypted messages & files, and WebMCP. |",
     "url": "https://github.com/aozorae/Edgechat",
     "license": "GPL-3.0",
@@ -1451,16 +1451,16 @@
    },
    {
     "full_name": "ancsemi/Haven",
-    "stars": 1315,
+    "stars": 1317,
     "desc": "Self-hosted private chat: no cloud, no telemetry, no Big Tech. Discord alternative that runs on your own machine.",
     "url": "https://github.com/ancsemi/Haven",
     "license": "AGPL-3.0",
     "language": "JavaScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Mininglamp-OSS/octo-server",
-    "stars": 1128,
+    "stars": 1129,
     "desc": "🐙 The Go backend powering OCTO — an open workplace built for humans × AI agents. REST & WebSocket APIs, Lobster (AI agent) orchestration, and WuKongIM real-time messaging control plane.",
     "url": "https://github.com/Mininglamp-OSS/octo-server",
     "license": "Apache-2.0",
@@ -1483,17 +1483,17 @@
     "url": "https://github.com/hackthedev/dcts-shipping",
     "license": "AGPL-3.0",
     "language": "JavaScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    }
   ]
  },
  "automation": {
   "label": "Tự động hoá quy trình",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "n8n-io/n8n",
-    "stars": 216162,
+    "stars": 216245,
     "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "url": "https://github.com/n8n-io/n8n",
     "license": "NOASSERTION",
@@ -1502,12 +1502,12 @@
    },
    {
     "full_name": "Significant-Gravitas/AutoGPT",
-    "stars": 188859,
+    "stars": 188874,
     "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
     "url": "https://github.com/Significant-Gravitas/AutoGPT",
     "license": "NOASSERTION",
     "language": "Python",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "appsmithorg/appsmith",
@@ -1520,7 +1520,7 @@
    },
    {
     "full_name": "enescingoz/awesome-n8n-templates",
-    "stars": 27063,
+    "stars": 27074,
     "desc": "655 free n8n workflow templates for AI agents, RAG chatbots, Gmail, Google Sheets, Telegram and more. Browse 17 categories, compare triggers and setup requirements, and download JSON files to import into n8n.",
     "url": "https://github.com/enescingoz/awesome-n8n-templates",
     "license": "NOASSERTION",
@@ -1529,16 +1529,16 @@
    },
    {
     "full_name": "getmaxun/maxun",
-    "stars": 18712,
+    "stars": 18713,
     "desc": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
     "url": "https://github.com/getmaxun/maxun",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "automatisch/automatisch",
-    "stars": 14070,
+    "stars": 14072,
     "desc": "The open source Zapier alternative. Build workflow automation without spending time and money.",
     "url": "https://github.com/automatisch/automatisch",
     "license": "NOASSERTION",
@@ -1556,7 +1556,7 @@
    },
    {
     "full_name": "certimate-go/certimate",
-    "stars": 9572,
+    "stars": 9576,
     "desc": "An open-source and free self-hosted SSL certificates ACME tool, automates the full-cycle of issuance, deployment, renewal, and monitoring visually. 完全开源免费的自托管 SSL 证书 ACME 工具，申请、部署、续期、监控全流程自动化可视化，支持各大主流云厂商。",
     "url": "https://github.com/certimate-go/certimate",
     "license": "MIT",
@@ -1565,34 +1565,34 @@
    },
    {
     "full_name": "n8n-io/nod",
-    "stars": 8254,
+    "stars": 8285,
     "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
     "url": "https://github.com/n8n-io/nod",
     "license": "Apache-2.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "KKKKhazix/agent-autoloop",
-    "stars": 7725,
+    "stars": 7728,
     "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
     "url": "https://github.com/KKKKhazix/agent-autoloop",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "crocodilestick/Calibre-Web-Automated",
-    "stars": 6999,
+    "stars": 7040,
     "desc": "Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!",
     "url": "https://github.com/crocodilestick/Calibre-Web-Automated",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "oomol-lab/open-connector",
-    "stars": 6474,
+    "stars": 6477,
     "desc": "Open-source auth gateway connecting 1800+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
     "url": "https://github.com/oomol-lab/open-connector",
     "license": "NOASSERTION",
@@ -1610,7 +1610,7 @@
    },
    {
     "full_name": "xianyu110/awesome-openclaw-tutorial",
-    "stars": 4585,
+    "stars": 4584,
     "desc": "OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部",
     "url": "https://github.com/xianyu110/awesome-openclaw-tutorial",
     "license": "NOASSERTION",
@@ -1628,7 +1628,7 @@
    },
    {
     "full_name": "DaKheera47/job-ops",
-    "stars": 4339,
+    "stars": 4341,
     "desc": "job-ops: DevOps principles applied to job hunting. A self-hosted pipeline to track, analyze, and assist your application process",
     "url": "https://github.com/DaKheera47/job-ops",
     "license": "NOASSERTION",
@@ -1637,16 +1637,16 @@
    },
    {
     "full_name": "TracecatHQ/tracecat",
-    "stars": 3991,
+    "stars": 3994,
     "desc": "Open-source agentic security automation platform.",
     "url": "https://github.com/TracecatHQ/tracecat",
     "license": "AGPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "av/harbor",
-    "stars": 3371,
+    "stars": 3373,
     "desc": "Stop configuring your AI stack. Start using it. One command brings a complete pre-wired LLM stack with hundreds of services to explore.",
     "url": "https://github.com/av/harbor",
     "license": "Apache-2.0",
@@ -1655,67 +1655,67 @@
    },
    {
     "full_name": "autobrr/autobrr",
-    "stars": 3300,
+    "stars": 3302,
     "desc": "Modern, easy to use download automation for torrents and usenet.",
     "url": "https://github.com/autobrr/autobrr",
     "license": "GPL-2.0",
     "language": "Go",
-    "updated": "2026-12-30"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "DialmasterOrg/Youtarr",
-    "stars": 1912,
+    "stars": 1913,
     "desc": "Self-hosted web app that automates downloading, organizing, and scheduling YouTube channel content with support for Plex, Kodi, Emby and Jellyfin",
     "url": "https://github.com/DialmasterOrg/Youtarr",
     "license": "ISC",
     "language": "JavaScript",
-    "updated": "2026-12-20"
+    "updated": "2027-01-01"
    }
   ]
  },
  "llm": {
   "label": "AI / LLM chạy cục bộ",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "Significant-Gravitas/AutoGPT",
-    "stars": 188859,
+    "stars": 188874,
     "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
     "url": "https://github.com/Significant-Gravitas/AutoGPT",
     "license": "NOASSERTION",
     "language": "Python",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "open-webui/open-webui",
-    "stars": 162623,
+    "stars": 162693,
     "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "url": "https://github.com/open-webui/open-webui",
     "license": "NOASSERTION",
     "language": "Svelte",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
-    "stars": 103822,
+    "stars": 104177,
     "desc": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "license": "NOASSERTION",
     "language": "JavaScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "unslothai/unsloth",
-    "stars": 86266,
+    "stars": 86623,
     "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "url": "https://github.com/unslothai/unsloth",
     "license": "Apache-2.0",
     "language": "Python",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "pathwaycom/serviette",
-    "stars": 58521,
+    "stars": 58513,
     "desc": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
     "url": "https://github.com/pathwaycom/serviette",
     "license": "MIT",
@@ -1724,16 +1724,16 @@
    },
    {
     "full_name": "LibreChat-AI/LibreChat",
-    "stars": 48803,
+    "stars": 48820,
     "desc": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
     "url": "https://github.com/LibreChat-AI/LibreChat",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "janhq/jan",
-    "stars": 46997,
+    "stars": 47017,
     "desc": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
     "url": "https://github.com/janhq/jan",
     "license": "NOASSERTION",
@@ -1742,16 +1742,16 @@
    },
    {
     "full_name": "langfuse/langfuse",
-    "stars": 39272,
+    "stars": 39287,
     "desc": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "url": "https://github.com/langfuse/langfuse",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "khoj-ai/khoj",
-    "stars": 38583,
+    "stars": 38592,
     "desc": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
     "url": "https://github.com/khoj-ai/khoj",
     "license": "AGPL-3.0",
@@ -1759,26 +1759,26 @@
     "updated": "2026-12-20"
    },
    {
-    "full_name": "onyx-dot-app/onyx",
-    "stars": 33977,
-    "desc": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-    "url": "https://github.com/onyx-dot-app/onyx",
-    "license": "NOASSERTION",
-    "language": "Python",
-    "updated": "2027-01-01"
-   },
-   {
     "full_name": "zeroclaw-labs/zeroclaw",
-    "stars": 33970,
+    "stars": 33994,
     "desc": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
     "url": "https://github.com/zeroclaw-labs/zeroclaw",
     "license": "Apache-2.0",
     "language": "Rust",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
+   },
+   {
+    "full_name": "onyx-dot-app/onyx",
+    "stars": 33980,
+    "desc": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+    "url": "https://github.com/onyx-dot-app/onyx",
+    "license": "NOASSERTION",
+    "language": "Python",
+    "updated": "2027-01-02"
    },
    {
     "full_name": "Zackriya-Solutions/meetily",
-    "stars": 33894,
+    "stars": 33915,
     "desc": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
     "url": "https://github.com/Zackriya-Solutions/meetily",
     "license": "MIT",
@@ -1787,43 +1787,43 @@
    },
    {
     "full_name": "kortix-ai/CompanyOS",
-    "stars": 20997,
+    "stars": 21000,
     "desc": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
     "url": "https://github.com/kortix-ai/CompanyOS",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "rocketride-org/rocketride-server",
-    "stars": 19763,
+    "stars": 19759,
     "desc": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
     "url": "https://github.com/rocketride-org/rocketride-server",
     "license": "MIT",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "OpenByteInc/QuantDinger",
-    "stars": 14776,
+    "stars": 14798,
     "desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
     "url": "https://github.com/OpenByteInc/QuantDinger",
     "license": "Apache-2.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "elie222/rakazo",
-    "stars": 12930,
+    "stars": 12983,
     "desc": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
     "url": "https://github.com/elie222/rakazo",
     "license": "Apache-2.0",
     "language": "TypeScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "KKKKhazix/AIHOT",
-    "stars": 12740,
+    "stars": 12755,
     "desc": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
     "url": "https://github.com/KKKKhazix/AIHOT",
     "license": "MIT",
@@ -1832,7 +1832,7 @@
    },
    {
     "full_name": "EKKOLearnAI/ekko-studio",
-    "stars": 12199,
+    "stars": 12200,
     "desc": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
     "url": "https://github.com/EKKOLearnAI/ekko-studio",
     "license": "MIT",
@@ -1841,7 +1841,7 @@
    },
    {
     "full_name": "getumbrel/llama-gpt",
-    "stars": 10911,
+    "stars": 10912,
     "desc": "A self-hosted, offline, ChatGPT-like chatbot. Powered by Llama 2. 100% private, with no data leaving your device. New: Code Llama support!",
     "url": "https://github.com/getumbrel/llama-gpt",
     "license": "MIT",
@@ -1850,22 +1850,22 @@
    },
    {
     "full_name": "PurpleDoubleD/locally-uncensored",
-    "stars": 10796,
+    "stars": 10836,
     "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "url": "https://github.com/PurpleDoubleD/locally-uncensored",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    }
   ]
  },
  "password": {
   "label": "Quản lý mật khẩu",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "keepassxreboot/keepassxc",
-    "stars": 31031,
+    "stars": 31058,
     "desc": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
     "url": "https://github.com/keepassxreboot/keepassxc",
     "license": "NOASSERTION",
@@ -1874,7 +1874,7 @@
    },
    {
     "full_name": "keeweb/keeweb",
-    "stars": 13063,
+    "stars": 13064,
     "desc": "Free cross-platform password manager compatible with KeePass",
     "url": "https://github.com/keeweb/keeweb",
     "license": "NOASSERTION",
@@ -1883,7 +1883,7 @@
    },
    {
     "full_name": "Kunzisoft/KeePassDX",
-    "stars": 8035,
+    "stars": 8045,
     "desc": "Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.",
     "url": "https://github.com/Kunzisoft/KeePassDX",
     "license": "GPL-3.0",
@@ -1892,12 +1892,12 @@
    },
    {
     "full_name": "gopasspw/gopass",
-    "stars": 7400,
+    "stars": 7402,
     "desc": "The slightly more awesome standard unix password manager for teams",
     "url": "https://github.com/gopasspw/gopass",
     "license": "MIT",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "MacPass/MacPass",
@@ -1910,7 +1910,7 @@
    },
    {
     "full_name": "PhilippC/keepass2android",
-    "stars": 6544,
+    "stars": 6548,
     "desc": "Password manager app for Android",
     "url": "https://github.com/PhilippC/keepass2android",
     "license": "GPL-3.0",
@@ -1919,7 +1919,7 @@
    },
    {
     "full_name": "passbolt/passbolt_api",
-    "stars": 6298,
+    "stars": 6297,
     "desc": "Passbolt Community Edition (CE) API. The JSON API for the open source password manager for teams!",
     "url": "https://github.com/passbolt/passbolt_api",
     "license": "AGPL-3.0",
@@ -1937,7 +1937,7 @@
    },
    {
     "full_name": "shuaiplus/nodewarden",
-    "stars": 4710,
+    "stars": 4716,
     "desc": "Bitwarden-compatible server running on Cloudflare Workers",
     "url": "https://github.com/shuaiplus/nodewarden",
     "license": "NOASSERTION",
@@ -1946,34 +1946,34 @@
    },
    {
     "full_name": "Volmarg/personal-management-system",
-    "stars": 4224,
+    "stars": 4227,
     "desc": "Your web application for managing personal data.",
     "url": "https://github.com/Volmarg/personal-management-system",
     "license": "MIT",
     "language": "PHP",
-    "updated": "2026-12-21"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "aliasvault/aliasvault",
-    "stars": 3748,
+    "stars": 3752,
     "desc": "Privacy-first password manager with built-in email aliasing. Fully encrypted and self-hostable.",
     "url": "https://github.com/aliasvault/aliasvault",
     "license": "AGPL-3.0",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "notinferred/keypaste",
-    "stars": 3217,
+    "stars": 3285,
     "desc": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
     "url": "https://github.com/notinferred/keypaste",
     "license": "AGPL-3.0",
     "language": "C#",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "padloc/padloc",
-    "stars": 2951,
+    "stars": 2952,
     "desc": "A modern, open source password manager for individuals and teams.",
     "url": "https://github.com/padloc/padloc",
     "license": "NOASSERTION",
@@ -1982,7 +1982,7 @@
    },
    {
     "full_name": "authpass/authpass",
-    "stars": 2822,
+    "stars": 2824,
     "desc": "AuthPass - Password Manager based on Flutter for all platforms. Keepass 2.x (KDBX 3 and KDBX 4) compatible.",
     "url": "https://github.com/authpass/authpass",
     "license": "GPL-3.0",
@@ -2014,11 +2014,11 @@
     "url": "https://github.com/nilsteampassnet/TeamPass",
     "license": "GPL-3.0",
     "language": "PHP",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "keepassium/KeePassium",
-    "stars": 1807,
+    "stars": 1810,
     "desc": "KeePass-compatible password manager for iOS and macOS",
     "url": "https://github.com/keepassium/KeePassium",
     "license": "NOASSERTION",
@@ -2027,12 +2027,12 @@
    },
    {
     "full_name": "Lifeforge-app/lifeforge",
-    "stars": 1749,
+    "stars": 1751,
     "desc": "A self-hosted solution to streamline and organize all aspects of your life.",
     "url": "https://github.com/Lifeforge-app/lifeforge",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "mprimi/portable-secret",
@@ -2047,20 +2047,20 @@
  },
  "photos": {
   "label": "Ảnh / media / phát phim",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "crocodilestick/Calibre-Web-Automated",
-    "stars": 6999,
+    "stars": 7040,
     "desc": "Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!",
     "url": "https://github.com/crocodilestick/Calibre-Web-Automated",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "mediacms-io/mediacms",
-    "stars": 5222,
+    "stars": 5223,
     "desc": "MediaCMS is a modern, fully featured open source video and media CMS",
     "url": "https://github.com/mediacms-io/mediacms",
     "license": "AGPL-3.0",
@@ -2069,25 +2069,25 @@
    },
    {
     "full_name": "WWBN/AVideo",
-    "stars": 2113,
+    "stars": 2114,
     "desc": "Self-hosted video platform for VOD, live streaming and monetization. PHP/MySQL backend, APIs, plugins and FFmpeg encoding integrations.",
     "url": "https://github.com/WWBN/AVideo",
     "license": "NOASSERTION",
     "language": "PHP",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "fireshare-app/fireshare",
-    "stars": 1581,
+    "stars": 1593,
     "desc": "Self host your media and share with unique links",
     "url": "https://github.com/fireshare-app/fireshare",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "ridhwaans/homehost",
-    "stars": 1201,
+    "stars": 1200,
     "desc": "self-hosted, Netflix-like app made for streaming",
     "url": "https://github.com/ridhwaans/homehost",
     "license": "MIT",
@@ -2105,12 +2105,12 @@
    },
    {
     "full_name": "GeiserX/Archive-TG",
-    "stars": 278,
+    "stars": 279,
     "desc": "Own your Telegram history. Automated, incremental backups with a local web viewer that feels just like the real app. Docker-ready and supports public chat sharing",
     "url": "https://github.com/GeiserX/Archive-TG",
     "license": "GPL-3.0",
     "language": "Rust",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "robinp7720/Oblecto",
@@ -2123,12 +2123,21 @@
    },
    {
     "full_name": "xuange6610/SyncWatch",
-    "stars": 151,
+    "stars": 152,
     "desc": "SyncWatch：开源、自托管、服务器、客户端、跨平台的 Watch Party / 同步观影 / 视频同步系统，支持 Windows、Android、macOS、Web，可远程一起看电影、一起看视频、一起看小说、同步播放、聊天、语音与屏幕共享、语音厅、房间、聊天频道、好友系统、免费实时实况看电影、免费实时实况看电视剧、免费实时实况视频、免费看vip和国外电影电视。服务器管理，支持一键部署，一键开启公网访问，独立数据库文件夹存储方便管理升级和更新，支持内网穿透，同一局域网0延迟，支持局域网同步观影，支持外网同步观影，一个同步播放器，适合双方或多方同步观影~多人房间 + 同步播放，本地视频一起看 ，在线视频/URL,APP跨平台客户端，帮助异地情侣同步观看影视、影音，屏幕共享",
     "url": "https://github.com/xuange6610/SyncWatch",
     "license": "Apache-2.0",
     "language": "JavaScript",
     "updated": "2026-09-22"
+   },
+   {
+    "full_name": "soulis-1256/assemblrr",
+    "stars": 104,
+    "desc": "Your media stack, automated",
+    "url": "https://github.com/soulis-1256/assemblrr",
+    "license": "GPL-3.0",
+    "language": "Shell",
+    "updated": "2026-12-29"
    },
    {
     "full_name": "Alchemist-Aloha/StashFlow",
@@ -2138,15 +2147,6 @@
     "license": "GPL-3.0",
     "language": "Dart",
     "updated": "2027-01-01"
-   },
-   {
-    "full_name": "soulis-1256/assemblrr",
-    "stars": 103,
-    "desc": "Your media stack, automated",
-    "url": "https://github.com/soulis-1256/assemblrr",
-    "license": "GPL-3.0",
-    "language": "Shell",
-    "updated": "2026-12-29"
    },
    {
     "full_name": "mrblomblo/blombooru",
@@ -2200,7 +2200,7 @@
     "url": "https://github.com/davidborzek/tvhgo",
     "license": "MIT",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "rfsbraz/telegram-downloader",
@@ -2209,7 +2209,7 @@
     "url": "https://github.com/rfsbraz/telegram-downloader",
     "license": "MIT",
     "language": "Python",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "armyofbear136/PHOBOS",
@@ -2233,47 +2233,47 @@
  },
  "monitoring": {
   "label": "Giám sát / DevOps",
-  "updated": "2027-01-01 01:53 UTC",
+  "updated": "2027-01-02 01:58 UTC",
   "items": [
    {
     "full_name": "louislam/uptime-kuma",
-    "stars": 96137,
+    "stars": 96176,
     "desc": "A fancy self-hosted monitoring tool",
     "url": "https://github.com/louislam/uptime-kuma",
     "license": "MIT",
     "language": "JavaScript",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "netdata/netdata",
-    "stars": 82093,
+    "stars": 82102,
     "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
     "url": "https://github.com/netdata/netdata",
     "license": "GPL-3.0",
     "language": "Go",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "langfuse/langfuse",
-    "stars": 39272,
+    "stars": 39287,
     "desc": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "url": "https://github.com/langfuse/langfuse",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "glanceapp/glance",
-    "stars": 38896,
+    "stars": 38907,
     "desc": "A self-hosted dashboard that puts all your feeds in one place",
     "url": "https://github.com/glanceapp/glance",
     "license": "AGPL-3.0",
     "language": "Go",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "dgtlmoon/changedetection.io",
-    "stars": 36795,
+    "stars": 36806,
     "desc": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
     "url": "https://github.com/dgtlmoon/changedetection.io",
     "license": "Apache-2.0",
@@ -2287,11 +2287,11 @@
     "url": "https://github.com/SigNoz/signoz",
     "license": "NOASSERTION",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "henrygd/beszel",
-    "stars": 28620,
+    "stars": 28667,
     "desc": "Lightweight server monitoring with historical data, docker stats, and alerts.",
     "url": "https://github.com/henrygd/beszel",
     "license": "MIT",
@@ -2300,7 +2300,7 @@
    },
    {
     "full_name": "ccfos/nightingale",
-    "stars": 13623,
+    "stars": 13625,
     "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
     "url": "https://github.com/ccfos/nightingale",
     "license": "Apache-2.0",
@@ -2309,7 +2309,7 @@
    },
    {
     "full_name": "TwiN/gatus",
-    "stars": 13275,
+    "stars": 13284,
     "desc": "Automated developer-oriented status page with alerting and incident support",
     "url": "https://github.com/TwiN/gatus",
     "license": "Apache-2.0",
@@ -2323,11 +2323,11 @@
     "url": "https://github.com/ClickHouse/ClickStack",
     "license": "MIT",
     "language": "TypeScript",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
    },
    {
     "full_name": "highlight/highlight",
-    "stars": 9408,
+    "stars": 9409,
     "desc": "highlight.io: The open source, full-stack monitoring platform. Error monitoring, session replay, logging, distributed tracing, and more.",
     "url": "https://github.com/highlight/highlight",
     "license": "NOASSERTION",
@@ -2336,7 +2336,7 @@
    },
    {
     "full_name": "apache/hertzbeat",
-    "stars": 7717,
+    "stars": 7725,
     "desc": "An AI-powered next-generation open source real-time observability system.",
     "url": "https://github.com/apache/hertzbeat",
     "license": "Apache-2.0",
@@ -2345,7 +2345,7 @@
    },
    {
     "full_name": "aceberg/WatchYourLAN",
-    "stars": 7688,
+    "stars": 7687,
     "desc": "Lightweight network IP scanner written in Go. With notifications, history, export to Grafana",
     "url": "https://github.com/aceberg/WatchYourLAN",
     "license": "MIT",
@@ -2354,12 +2354,12 @@
    },
    {
     "full_name": "rcourtman/Pulse",
-    "stars": 7433,
+    "stars": 7440,
     "desc": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
     "url": "https://github.com/rcourtman/Pulse",
     "license": "MIT",
     "language": "Go",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "uptrace/uptrace",
@@ -2381,12 +2381,12 @@
    },
    {
     "full_name": "MacRimi/ProxMenux",
-    "stars": 3511,
+    "stars": 3513,
     "desc": "Menu-driven Proxmox VE toolkit — post-install, backup/restore and a live web dashboard for the homelab.",
     "url": "https://github.com/MacRimi/ProxMenux",
     "license": "GPL-3.0",
     "language": "Python",
-    "updated": "2027-01-01"
+    "updated": "2027-01-02"
    },
    {
     "full_name": "operacle/checkcle",
@@ -2399,7 +2399,7 @@
    },
    {
     "full_name": "milesmcc/shynet",
-    "stars": 3156,
+    "stars": 3157,
     "desc": "Modern, privacy-friendly, and detailed web analytics that works without cookies or JS.",
     "url": "https://github.com/milesmcc/shynet",
     "license": "Apache-2.0",
@@ -2408,12 +2408,12 @@
    },
    {
     "full_name": "monoscope-tech/monoscope",
-    "stars": 2327,
+    "stars": 2335,
     "desc": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
     "url": "https://github.com/monoscope-tech/monoscope",
     "license": "AGPL-3.0",
     "language": "Haskell",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
    }
   ]
  }
